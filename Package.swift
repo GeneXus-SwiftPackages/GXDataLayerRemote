@@ -10,7 +10,7 @@ let package = Package(
 			targets: ["GXDataLayerRemoteWrapper"])
 	],
 	dependencies: [
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXDataLayer.git", exact: "5.1.0-beta.22")
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXDataLayer.git", exact: "5.1.0-beta.24")
 	],
 	targets: [
 		.target(name: "GXDataLayerRemoteWrapper",
@@ -21,8 +21,8 @@ let package = Package(
 				path: "Sources"),
 		.binaryTarget(
 			name: "GXDataLayerRemote",
-			url: "https://pkgs.genexus.dev/iOS/beta/GXDataLayerRemote-5.1.0-beta.22.xcframework.zip",
-			checksum: "287e90ea250b2f064752520a4e883b8a554a31f3f86c54039ef466e9008717ca"
+			url: "https://pkgs.genexus.dev/iOS/beta/GXDataLayerRemote-5.1.0-beta.24.xcframework.zip",
+			checksum: "050a0f29f9d05a8b602c46ab12cdd62dfeeea49926126e78f9dfc7bc992ba1b6"
 		)
 	]
 )
